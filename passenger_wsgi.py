@@ -31,7 +31,7 @@ setup_logging()
 log = logging.getLogger("passenger_wsgi")
 
 # ⚠️ این را با همان مقداری که در دستور setWebhook استفاده کردی جایگزین کن (تولید‌شده با openssl rand -hex 32):
-SECRET_TOKEN = "a04d572efbc5b6fb39660a47a3dea5ab7be2c40a5babe92be7e3c44fbb1b9ecf"
+SECRET_TOKEN = "fill it"
 
 _started = False
 
